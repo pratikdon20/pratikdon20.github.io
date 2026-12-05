@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pratik Sapkota | Official Website</title>
+
+<meta name="description" content="Official website of Pratik Sapkota, App Developer and Technology Enthusiast. Explore programming, AI, web development and projects.">
+
+<meta name="author" content="Pratik Sapkota">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080d1b">
+
+<link rel="canonical" href="https://pratik-sapkota.github.io/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pratik Sapkota",
+  "url": "https://pratik-sapkota.github.io/",
+  "jobTitle": "App Developer",
+  "description": "App Developer and Technology Enthusiast interested in Python, AI and Software Development.",
+  "sameAs": [
+    "https://github.com/pratikdon20"
+  ]
+}
+</script>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080d1b;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,13,27,.95);
+  backdrop-filter: blur(12px);
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1b2945;
+}
+
+.logo {
+  color: #35aaff;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #35aaff;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background:
+  radial-gradient(ellipse at top, #12396a 0%, #080d1b 65%);
+}
+
+.avatar {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg,#087cff,#6b42ff);
+  border: 4px solid #58baff;
+  box-shadow: 0 0 35px #087cff80;
+  margin-bottom: 25px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+.hero h1 {
+  font-size: clamp(34px,7vw,65px);
+  margin-bottom: 10px;
+}
+
+.hero h1 span {
+  color: #35aaff;
+}
+
+.hero p {
+  color: #b9c7dc;
+  max-width: 550px;
+  margin-bottom: 25px;
+}
+
+.tag {
+  color: #54baff;
+  border: 1px solid #2876c8;
+  padding: 7px 17px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background: #087cff;
+  padding: 12px 25px;
+  border-radius: 9px;
+  margin: 7px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #0056c9;
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #35aaff;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.section-title span {
+  color: #35aaff;
+}
+
+.about {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  color: #bdc9db;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111c32;
+  border: 1px solid #233b5f;
+  padding: 25px;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #35aaff;
+  box-shadow: 0 8px 30px #087cff20;
+}
+
+.card h3 {
+  color: #52baff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aebdd1;
+  font-size: 14px;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #233b5f;
+  color: #91a4bd;
+  font-size: 13px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .7s;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 14px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  nav a {
+    margin-left: 9px;
+    font-size: 11px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PRATIK.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="avatar">PS</div>
+
+  <div class="tag">APP DEVELOPER • TECH ENTHUSIAST</div>
+
+  <h1>Hi, I'm <span>Pratik Sapkota</span></h1>
+
+  <p>
+    Welcome to my official website.
+    I love building apps, exploring Artificial Intelligence
+    and creating modern digital experiences.
+  </p>
+
+  <a class="btn" href="#about">Explore More</a>
+  <a class="btn btn-outline"
+     href="https://github.com/pratikdon20"
+     target="_blank">My GitHub</a>
+</section>
+
+<section id="about" class="reveal">
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="about">
+    <p>
+      I'm Pratik Sapkota, an aspiring software developer
+      and technology enthusiast from Nepal.
+      I'm passionate about programming, artificial intelligence,
+      app development and modern technology.
+      My goal is to become a professional software and AI developer
+      and create useful digital products.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2 class="section-title">My <span>Skills</span></h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Python</h3>
+      <p>Programming and software development.</p>
+    </div>
+
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript and Bootstrap.</p>
+    </div>
+
+    <div class="card">
+      <h3>Artificial Intelligence</h3>
+      <p>Exploring AI technologies and applications.</p>
+    </div>
+
+    <div class="card">
+      <h3>App Development</h3>
+      <p>Creating modern mobile applications.</p>
+    </div>
+
+    <div class="card">
+      <h3>Firebase</h3>
+      <p>Learning backend and cloud technologies.</p>
+    </div>
+
+    <div class="card">
+      <h3>UI/UX Design</h3>
+      <p>Designing modern digital experiences.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2 class="section-title">My <span>Projects</span></h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>PRATIK JARVIS</h3>
+      <p>A personal AI assistant project.</p>
+    </div>
+
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>My official online identity and portfolio.</p>
+    </div>
+
+    <div class="card">
+      <h3>Future Projects</h3>
+      <p>More innovative technology projects coming soon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact reveal">
+  <h2 class="section-title">Connect <span>With Me</span></h2>
+
+  <p style="color:#bdc9db">
+    Follow my journey in technology and development.
+  </p>
+
+  <a class="btn"
+     href="https://github.com/pratikdon20"
+     target="_blank">GitHub Profile</a>
+</section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Pratik Sapkota. All Rights Reserved.</p>
+  <p>Designed with passion for technology.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el => {
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
