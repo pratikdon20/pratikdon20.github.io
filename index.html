@@ -22,7 +22,9 @@
  "jobTitle":"Aspiring Software Developer",
  "description":"App Developer and Technology Enthusiast from Nepal.",
  "sameAs":[
-  "https://github.com/pratikdon20"
+  "https://github.com/pratikdon20",
+  "https://www.instagram.com/pratikdon_20?knvt=MXZkZnlrdnIxdXRicg==",
+  "https://www.facebook.com/share/1CZH6hANhw/"
  ]
 }
 </script>
@@ -145,6 +147,23 @@ h1 span,.section-title span {
  border:1px solid #35aaff;
 }
 
+.social-btn {
+ min-width:125px;
+}
+
+.instagram {
+ background:linear-gradient(45deg,#833ab4,#fd1d1d,#fcb045);
+}
+
+.facebook {
+ background:#1877f2;
+}
+
+.github {
+ background:#24292f;
+ border:1px solid #536273;
+}
+
 section {
  padding:75px 8%;
 }
@@ -194,6 +213,14 @@ section {
 
 .contact {
  text-align:center;
+}
+
+.social-links {
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:8px;
+ margin-top:20px;
 }
 
 footer {
@@ -249,6 +276,7 @@ footer {
   <a href="#about">About</a>
   <a href="#skills">Skills</a>
   <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
  </nav>
 </header>
 
@@ -274,9 +302,9 @@ footer {
 
  <a class="btn" href="#about">Explore More</a>
 
- <a class="btn outline"
+ <a class="btn outline github"
  href="https://github.com/pratikdon20"
- target="_blank">
+ target="_blank" rel="noopener noreferrer">
  My GitHub
  </a>
 
@@ -368,7 +396,7 @@ footer {
  </div>
 </section>
 
-<section class="contact reveal">
+<section class="contact reveal" id="contact">
 
  <h2 class="section-title">
  Connect <span>With Me</span>
@@ -378,11 +406,27 @@ footer {
  Follow my journey in technology and development.
  </p>
 
- <a class="btn"
- href="https://github.com/pratikdon20"
- target="_blank">
- GitHub Profile
- </a>
+ <div class="social-links">
+
+  <a class="btn social-btn github"
+  href="https://github.com/pratikdon20"
+  target="_blank" rel="noopener noreferrer">
+  GitHub
+  </a>
+
+  <a class="btn social-btn instagram"
+  href="https://www.instagram.com/pratikdon_20?knvt=MXZkZnlrdnIxdXRicg=="
+  target="_blank" rel="noopener noreferrer">
+  Instagram
+  </a>
+
+  <a class="btn social-btn facebook"
+  href="https://www.facebook.com/share/1CZH6hANhw/"
+  target="_blank" rel="noopener noreferrer">
+  Facebook
+  </a>
+
+ </div>
 
 </section>
 
